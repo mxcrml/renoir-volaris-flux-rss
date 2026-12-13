@@ -473,7 +473,7 @@
   "dpe": "D",
   "description": "Sur la commune de Lunéville, dans un quartier central à proximité de toutes les commodités, venez découvrir ce bel appartement de 6 pièces disposant de deux stationnements.\nIl se compose d’un grand séjour lumineux, offrant une magnifique hauteur sous plafond et de superbes poutres apparentes. Vous profiterez également d’un accès à une cuisine indépendante entièrement équipée ainsi qu’à une buanderie.\nCôté nuit, l’appartement propose une suite parentale avec salle de bain et dressing, ainsi que deux chambres supplémentaires, dont l’une bénéficie d’une mezzanine. Une salle d’eau indépendante complète l’ensemble.\nCe bien possède beaucoup de charme et de volumes, nous vous invitons à le visiter sans plus tarder.",
   "first_seen": "2026-07-23T13:21:10.695611+00:00",
-  "active": false
+  "active": true
  },
  "https://www.renoiretvaloris.com/vente/appartement-studio-1-piece-nancy-54000,VA2330": {
   "url": "https://www.renoiretvaloris.com/vente/appartement-studio-1-piece-nancy-54000,VA2330",
@@ -8072,6 +8072,23 @@
   "dpe": "D",
   "description": "Située au cœur de Villers-lès-Nancy, à deux pas du parc de Graffigny, découvrez cette maison familiale entretenue, offrant cinq chambres, une agréable terrasse à l’abri des regards, un grand jardin agrémenté d’arbres fruitiers ainsi que deux places de stationnement extérieures. Son emplacement privilégié permet de profiter pleinement d’une vie de quartier, avec un accès immédiat aux commerces du centre, aux écoles, aux transports en commun et aux principaux axes routiers.\nAgencée sur trois niveaux, la maison s’ouvre au rez-de-chaussée sur un hall d’entrée donnant directement accès à la pièce de vie. Dans le prolongement, une cuisine équipée ainsi qu'une terrasse de belle dimension, accessible de plain-pied et préservée des regards, constituant un véritable espace de vie supplémentaire pour profiter des beaux jours.\nUn WC indépendant ainsi qu’une pièce de rangement pouvant être transformée en bureau complètent ce niveau.\nAu niveau inférieur, vous découvrirez une première chambre, une buanderie équipée d’une douche et d’un WC, ainsi qu’un salon d'hiver permettant de profiter d’un espace de détente supplémentaire tout au long de l’année. Un grand atelier et une cave complètent cet ensemble.\nAu premier étage, l’espace nuit s’organise en deux parties distinctes. D’un côté, deux chambres, dont l’une avec placards intégrés, ainsi qu’une salle d’eau avec WC. De l’autre, deux chambres supplémentaires, une seconde salle d’eau et un quatrième WC. Cette distribution offre à chacun son intimité et un confort particulièrement appréciable pour une vie de famille.\nDes combles accessibles offrent également une capacité de stockage supplémentaire.\nÀ l’extérieur, le grand jardin agrémenté d’arbres fruitiers constitue un véritable havre de verdure en plein cœur de Villers-lès-Nancy, idéal pour les moments de détente, les repas en famille et les jeux des enfants.",
   "first_seen": "2026-12-05T16:33:12.612432+00:00",
+  "active": true
+ },
+ "https://www.renoiretvaloris.com/vente/appartement-t2-2-pieces-nancy-54000,VA4237": {
+  "url": "https://www.renoiretvaloris.com/vente/appartement-t2-2-pieces-nancy-54000,VA4237",
+  "title": "À vendre - T2, 2 pièces situé à Nancy (54000)",
+  "image": "https://img.netty.immo/productcw/renoirvaloris/2/VA4237/appartement-t2-2-pieces-nancy-54000-1796827257-VA4237_26_l.jpg",
+  "meta_desc": "Découvrez cet appartement (t2) de 2 pièces situé à Nancy (54000) disponible en vente.",
+  "price": "1 344 €",
+  "surface": "44",
+  "terrain": null,
+  "rooms": "2",
+  "bedrooms": "1",
+  "location": "Place de stationnement privative",
+  "reference": "VA4237",
+  "dpe": "D",
+  "description": "À Nancy, au cœur du quartier du Faubourg des Trois Maisons et à proximité immédiate des commodités, découvrez cet appartement lumineux situé au troisième étage d’une résidence sécurisée et bien entretenue, disposant d’un ascenseur.\nDès l’entrée, un dégagement dessert une agréable pièce de vie baignée de lumière avec une cuisine ouverte.\nLa partie nuit se compose d’une chambre spacieuse ainsi que d’une salle d’eau indépendante avec WC.\nUne place de stationnement privative vient compléter le bien. Une seconde est également proposée à la vente en supplément.\nÀ découvrir sans tarder.",
+  "first_seen": "2026-12-13T23:05:09.128429+00:00",
   "active": true
  }
 }
