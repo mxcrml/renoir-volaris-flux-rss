@@ -7,7 +7,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>fr</language>
-    <lastBuildDate>Wed, 30 Dec 2026 15:32:08 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:42:29 +0000</lastBuildDate>
+    <item>
+      <title>10 000 € — 81 m² — Stationnement</title>
+      <link>https://www.renoiretvaloris.com/vente/appartement-t4-5-pieces-nancy-54000,VA4242</link>
+      <description>&lt;img src="https://img.netty.immo/productcw/renoirvaloris/2/VA4242/appartement-t4-5-pieces-nancy-54000-1798459777-VA4242_7_l.jpg" width="400"/&gt;&lt;br/&gt;&lt;b&gt;À vendre - T4, 5 pièces situé à Nancy (54000)&lt;/b&gt;&lt;br/&gt;Prix : 10 000 € • Surface : 81 m² • Pièces : 5 • Chambres : 3 • Localisation : Stationnement • DPE : C • Réf. VA4242&lt;br/&gt;&lt;br/&gt;À Nancy, Rue de Saurupt et en second corps de bâtiment, venez découvrir ce bel appartement de trois chambres bénéficiant d'une rénovation de 2020, de la climatisation et d'une place de parking privative.
+Situé au troisième étage, vous apprécierez un vaste salon-séjour lumineux de plus de 35 m² ouvert sur une cuisine américaine entièrement équipée.
+Dans la continuité, vous trouverez deux belles chambres avec rangements, une troisième pouvant faire office de chambre d'enfant ou de bureau, une salle de bains au goût du jour et un WC indépendant.
+Vous disposerez également d'une cave au sous-sol du bâtiment et la possibilité d'acquérir une place de parking privative pour 10 000 €.
+Nous vous invitons à le visiter sans plus tarder.</description>
+      <guid isPermaLink="false">https://www.renoiretvaloris.com/vente/appartement-t4-5-pieces-nancy-54000,VA4242</guid>
+      <enclosure url="https://img.netty.immo/productcw/renoirvaloris/2/VA4242/appartement-t4-5-pieces-nancy-54000-1798459777-VA4242_7_l.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 31 Dec 2026 15:42:27 +0000</pubDate>
+    </item>
     <item>
       <title>12 m² — Nancy 54000</title>
       <link>https://www.renoiretvaloris.com/vente/stationnement-parking-1-place-nancy-54000,VS039</link>
@@ -645,20 +657,6 @@ L'appartement bénéficie d'une consommation énergétique maîtrisée, avec not
       <guid isPermaLink="false">https://www.renoiretvaloris.com/vente/appartement-t5-et-plus-5-pieces-laxou-54520,VA3966</guid>
       <enclosure url="https://img.netty.immo/productcw/renoirvaloris/2/VA3966/appartement-t5-et-plus-5-pieces-laxou-54520-1790489835-VA3966_2_l.jpg" length="0" type="image/jpeg"/>
       <pubDate>Tue, 29 Sep 2026 14:19:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>130 m² — Nancy 54000 - Canal / Rives-de-Meurthe</title>
-      <link>https://www.renoiretvaloris.com/vente/appartement-t5-et-plus-5-pieces-nancy-54000,VA4100</link>
-      <description>&lt;img src="https://img.netty.immo/productcw/renoirvaloris/2/VA4100/appartement-t5-et-plus-5-pieces-nancy-54000-1789683476-VA4100_27_l.jpg" width="400"/&gt;&lt;br/&gt;&lt;b&gt;À vendre - T5 et plus, 5 pièces situé à Nancy (54000)&lt;/b&gt;&lt;br/&gt;Surface : 130 m² • Pièces : 5 • Chambres : 3 • Localisation : Nancy 54000 - Canal / Rives-de-Meurthe • DPE : C • Réf. VA4100&lt;br/&gt;&lt;br/&gt;À Nancy, entre les Rives-de-Meurthe et l'Hôpital Central découvrez cet appartement de standing comprenant 3 chambres et offrant plus de 110 m² de terrasses et balcon exposés Sud-Ouest avec une vue dégagée, ainsi que 2 stationnements privatifs avec prise de recharge.
-Situé au troisième et dernier étage, avec ascenseur, d'une résidence récente construite en 2024 et ne comptant que 7 lots, il profite d'une entrée avec placard donnant sur une pièce de vie de 43 m² avec cuisine, le tout ouvert sur une première terrasse en accès direct, de près de 96 m².
-Les larges baies vitrées s'ouvrent entièrement sur les extérieurs et donnent une sensation de volume et de luminosité rare : Un nouvel espace de vie se dessine alors, pour recevoir et déjeuner au soleil jusqu'au coucher de soleil.
-L'espace nuit comprend quant à lui, trois chambres dont une suite parentale de 28 m² avec salle de bains, dressing, balcon et terrasse mais aussi deux chambres de 14 m² et 14,8 m², équipées de placards intégrés dont une bénéficie d'un accès extérieur.
-Une seconde salle de bains, un WC indépendant et une buanderie complètent ce bien.
-En agrément, vous disposez de deux places de parking et d'un cellier en rez-de-chaussée.
-L'appartement est en excellent état et prêt à vivre.</description>
-      <guid isPermaLink="false">https://www.renoiretvaloris.com/vente/appartement-t5-et-plus-5-pieces-nancy-54000,VA4100</guid>
-      <enclosure url="https://img.netty.immo/productcw/renoirvaloris/2/VA4100/appartement-t5-et-plus-5-pieces-nancy-54000-1789683476-VA4100_27_l.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 24 Sep 2026 12:52:44 +0000</pubDate>
     </item>
   </channel>
 </rss>
